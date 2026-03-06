@@ -1,11 +1,12 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="MeetingTaskManagement.Api/MeetingTaskManagement.Api.csproj" />
-    <Project Path="MeetingTaskManagement.Application/MeetingTaskManagement.Application.csproj" />
-    <Project Path="MeetingTaskManagement.Domain/MeetingTaskManagement.Domain.csproj" />
-    <Project Path="MeetingTaskManagement.Infrastructure/MeetingTaskManagement.Infrastructure.csproj" />
+    <Project Path="src/MeetingTaskManagement.Api/MeetingTaskManagement.Api.csproj" />
+    <Project Path="src/MeetingTaskManagement.Application/MeetingTaskManagement.Application.csproj" />
+    <Project Path="src/MeetingTaskManagement.Domain/MeetingTaskManagement.Domain.csproj" />
+    <Project Path="src/MeetingTaskManagement.Infrastructure/MeetingTaskManagement.Infrastructure.csproj" />
   </Folder>
+
   <Folder Name="/tests/">
-    <Project Path="MeetingTaskManagement.Tests/MeetingTaskManagement.Tests.csproj" />
+    <Project Path="tests/MeetingTaskManagement.Tests/MeetingTaskManagement.Tests.csproj" />
   </Folder>
 </Solution>
