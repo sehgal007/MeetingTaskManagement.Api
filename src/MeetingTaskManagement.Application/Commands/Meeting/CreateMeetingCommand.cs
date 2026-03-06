@@ -7,7 +7,7 @@ using MeetingTaskManagement.Application.Interfaces;
 namespace MeetingTaskManagement.Application.Commands.Meeting;
 
 /// <summary>
-/// Command used to create a new meeting.
+/// Command used to create a new meeting
 /// </summary>
 /// <param name="Title">Title of the meeting.</param>
 /// <param name="Description">Description or purpose of the meeting.</param>
